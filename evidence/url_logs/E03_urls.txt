@@ -1,0 +1,5 @@
+Email_ID: E03
+    Source: Email body (text/plain)
+    Defanged_URL: hxxps[://]portal[.]sutech-mock[.]example/account
+    CyberChef_Decoded: None
+    Finding: Official domain match (sutech-mock[.]example); benign self-service portal link (TC-04); defanged offline, never clicked.

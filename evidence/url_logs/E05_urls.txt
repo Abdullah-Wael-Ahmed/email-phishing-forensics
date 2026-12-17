@@ -1,0 +1,5 @@
+Email_ID: E05
+    Source: Email body (text/plain)
+    Defanged_URL: hxxps[://]sutech-billing-portal[.]test/remit/update-bank
+    CyberChef_Decoded: None
+    Finding: Lookalike brand domain (sutech-billing-portal[.]test) with bank-update path(/remit/update-bank) (T1566.002); defanged offline, never clicked.

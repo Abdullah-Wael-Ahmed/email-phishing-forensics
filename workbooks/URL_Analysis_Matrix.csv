@@ -1,0 +1,11 @@
+﻿Email_ID,Source_Location,Defanged_URL,Defanged_Host,Official_Domain_Match,Typosquat_Or_Lookalike,Encoded_Or_Redirect_Param,CyberChef_Decoded_Value,Safe_Static_Only_TC03,URL_Score_20,MITRE_ATTACK,Screenshot_Filename
+E01,Body(text/html),hxxps[://]sutech-m0ck[.]invalid/sso/verify?u=c3RhZmYudXNlcjAxQHN1dGVjaC1tb2NrLmV4YW1wbGU=&next=login,sutech-m0ck[.]invalid,No,Yes,Yes,staff.user01@sutech-mock.example,Yes,20,T1566.002,E01_cyberchef_url.png;E01_cyberchef_b64.png
+E02,None,None,None,N/A,N/A,N/A,None,N/A,0,None,None
+E03,Body(text/plain),hxxps[://]portal[.]sutech-mock[.]example/account,portal[.]sutech-mock[.]example,Yes,No,No,None,Yes,0,None,None
+E04,None,None,None,N/A,N/A,N/A,None,N/A,N/A,N/A,None
+E05,Body(text/plain),hxxps[://]sutech-billing-portal[.]test/remit/update-bank,sutech-billing-portal[.]test,No,Yes,No,None,Yes,10,T1566.002,E05_cyberchef_url.png
+E06,None,None,None,N/A,N/A,N/A,None,N/A,0,None,None
+E07,Attachment (Payment_Receipt.pdf.html),hxxps[://]pay-verify[.]invalid/harvest/session,pay-verify[.]invalid,No,No,No,None,Yes,15,T1566.001,E07_harvest_form.png
+E08,Attachment (Shipping_Label.pdf.js),hxxps[://]cdn-stage[.]invalid/drop/payload.bin,cdn-stage[.]invalid,No,No,No,None,Yes,8,T1566.001,E08_js_script.png
+E09,Body(text/plain),hxxps[://]click[.]bulk-mailer[.]test/r?dest=aHR0cHM6Ly9ldmVudHMtcG9ydGFsLnRlc3Qvc2lnbnVw,click[.]bulk-mailer[.]test,No,No,Yes,hxxps[://]events-portal[.]test/signup,Yes,14,T1566.002,E09_cyberchef_b64_defang.png
+E10,None,None,None,N/A,N/A,N/A,None,N/A,0,None,None

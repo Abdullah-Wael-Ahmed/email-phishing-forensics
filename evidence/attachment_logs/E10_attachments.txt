@@ -1,0 +1,8 @@
+Email_ID: E10
+Attachment: Q4_2026_Sustainability_Bulletin.pdf
+SHA256: B1E365E5756E3BD209D42A3915C6B82CAAD77E42CAC59CCB84DD1FCBA9EE46D0
+Declared_MIME: application/pdf
+Magic_Bytes: 25 50 44 46 2D 31 2E 34 (%PDF-1.4 - PDF document, version 1.4, 1 page)
+MIME_Magic_Mismatch: No (matches application/pdf)
+Static_Indicators: None (clean minimal inert PDF baseline; no embedded JavaScript, launch actions, or external links)
+Safe_TC03_Note: Inspected statically in offline Kali VM (network disconnected) and offline CyberChef; VirusTotal hash-only check (0 matches - synthetic; E10_virustotal_pdf.png).

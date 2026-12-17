@@ -1,0 +1,24 @@
+Return-Path: <billing@sutech-billing-portal.test>
+Delivered-To: finance.lead@sutech-mock.example
+Received: from edge-gw.sutech-mock.example (edge-gw.sutech-mock.example [10.10.5.10])
+	by mailbox01.sutech-mock.example with ESMTPS id e05Hop2
+	for <finance.lead@sutech-mock.example>; Tue, 08 Dec 2026 11:42:14 +0200
+Received: from mail.sutech-billing-portal.test (mail.sutech-billing-portal.test [192.0.2.88])
+	by edge-gw.sutech-mock.example with ESMTPS id e05Hop1
+	for <finance.lead@sutech-mock.example>; Tue, 08 Dec 2026 11:42:10 +0200
+Authentication-Results: edge-gw.sutech-mock.example;
+	spf=pass (192.0.2.88 is authorized for sutech-billing-portal.test) smtp.mailfrom=sutech-billing-portal.test;
+	dkim=pass header.d=sutech-billing-portal.test header.s=mail;
+	dmarc=none header.from=sutech-billing-portal.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sutech-billing-portal.test; s=mail;
+	h=from:to:subject:date:message-id; bh=SYNTHETIC_DEMO_BH_E05=;
+	b=SYNTHETIC_DEMO_SIGNATURE_E05==
+From: "Billing Desk - SU TECH Partner" <billing@sutech-billing-portal.test>
+Reply-To: <remittance.desk@external-finance.invalid>
+To: <finance.lead@sutech-mock.example>
+Subject: Updated Invoice Settlement Details for December Cycle
+Date: Tue, 08 Dec 2026 11:42:09 +0200
+Message-ID: <20261208114209.7740@sutech-billing-portal.test>
+X-Originating-IP: [192.0.2.88]
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"

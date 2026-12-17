@@ -1,0 +1,20 @@
+Return-Path: <bounces+7421@bulk-mailer.test>
+Delivered-To: staff.user09@sutech-mock.example
+Received: from edge-gw.sutech-mock.example (edge-gw.sutech-mock.example [10.10.5.10])
+	by mailbox01.sutech-mock.example with ESMTPS id e09Hop2
+	for <staff.user09@sutech-mock.example>; Thu, 10 Dec 2026 11:05:05 +0200
+Received: from mta140.bulk-mailer.test (mta140.bulk-mailer.test [192.0.2.140])
+	by edge-gw.sutech-mock.example with ESMTP id e09Hop1
+	for <staff.user09@sutech-mock.example>; Thu, 10 Dec 2026 11:05:01 +0200
+Authentication-Results: edge-gw.sutech-mock.example;
+	spf=pass (192.0.2.140 is authorized for bulk-mailer.test) smtp.mailfrom=bulk-mailer.test;
+	dkim=none;
+	dmarc=none header.from=promo-relay.test
+From: "Tech Summit Events" <events@promo-relay.test>
+To: <staff.user09@sutech-mock.example>
+Subject: Last Chance: Claim Your Free Conference Pass Today
+Date: Thu, 10 Dec 2026 11:05:00 +0200
+Message-ID: <20261210110500.8812@bulk-mailer.test>
+X-Originating-IP: [192.0.2.140]
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"

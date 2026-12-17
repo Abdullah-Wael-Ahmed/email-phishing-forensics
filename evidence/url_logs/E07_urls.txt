@@ -1,0 +1,5 @@
+Email_ID: E07
+    Source: Attachment (Payment_Receipt.pdf.html <form action>)
+    Defanged_URL: hxxps[://]pay-verify[.]invalid/harvest/session
+    CyberChef_Decoded: None
+    Finding: Embedded credential-harvesting POST form endpoint inside MIME-spoofed double-extension HTML attachment (T1566.001); inspected statically in offline Kali VM, never visited.

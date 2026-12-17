@@ -1,0 +1,43 @@
+Return-Path: <bounce-8841@mailer-relay.invalid>
+Delivered-To: staff.user01@sutech-mock.example
+Received: from edge-gw.sutech-mock.example (edge-gw.sutech-mock.example [10.10.5.10])
+	by mailbox01.sutech-mock.example with ESMTPS id e01Hop2
+	for <staff.user01@sutech-mock.example>; Mon, 07 Dec 2026 09:14:26 +0200
+Received: from relay09.mailer-relay.invalid (relay09.mailer-relay.invalid [203.0.113.45])
+	by edge-gw.sutech-mock.example with ESMTP id e01Hop1
+	for <staff.user01@sutech-mock.example>; Mon, 07 Dec 2026 09:14:23 +0200
+Authentication-Results: edge-gw.sutech-mock.example;
+	spf=fail (edge-gw.sutech-mock.example: domain of mailer-relay.invalid does not designate 203.0.113.45 as permitted sender) smtp.mailfrom=mailer-relay.invalid;
+	dkim=none;
+	dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=sutech-mock.example
+From: "IT Helpdesk Support" <it-support@sutech-mock.example>
+Reply-To: <helpdesk-verify@sutech-m0ck.invalid>
+To: <staff.user01@sutech-mock.example>
+Subject: [URGENT] Action Required: Verify Your SSO Account Within 2 Hours
+Date: Mon, 07 Dec 2026 09:14:22 +0200
+Message-ID: <20261207091422.9941@mailer-relay.invalid>
+X-Originating-IP: [203.0.113.45]
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="====C3T02_BOUNDARY_E01===="
+
+--====C3T02_BOUNDARY_E01====
+Content-Type: text/plain; charset="utf-8"
+
+Dear Staff Member,
+
+Your university Single Sign-On account has been flagged for immediate suspension.
+Failure to verify your credentials within 2 hours will lock your mailbox.
+
+Verify immediately: https://sutech-m0ck.invalid/sso/verify?u=c3RhZmYudXNlcjAxQHN1dGVjaC1tb2NrLmV4YW1wbGU=&next=login
+
+IT Helpdesk Support (Synthetic Training Sample - CET231 P07)
+--====C3T02_BOUNDARY_E01====
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear Staff Member,</p>
+<p><strong>URGENT:</strong> Your Single Sign-On account will be suspended in 2 hours.</p>
+<p><a href="https://sutech-m0ck.invalid/sso/verify?u=c3RhZmYudXNlcjAxQHN1dGVjaC1tb2NrLmV4YW1wbGU=&amp;next=login">Verify Your Account Now</a></p>
+<p>IT Helpdesk Support</p>
+</body></html>
+--====C3T02_BOUNDARY_E01====--

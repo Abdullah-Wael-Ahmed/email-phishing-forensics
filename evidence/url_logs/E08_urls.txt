@@ -1,0 +1,5 @@
+Email_ID: E08
+    Source: Attachment (Shipping_Label.zip/Shipping_Label.pdf.js)
+    Defanged_URL: hxxps[://]cdn-stage[.]invalid/drop/payload.bin
+    CyberChef_Decoded: None
+    Finding: Embedded stage-2 payload download URL inside double-extension JS dropper stub inside ZIP archive (T1566.001); inspected statically in offline Kali VM, never visited.

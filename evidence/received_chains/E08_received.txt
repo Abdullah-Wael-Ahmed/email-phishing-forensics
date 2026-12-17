@@ -1,0 +1,12 @@
+Hop 1:
+    From: node77.parcel-dispatch.invalid [198.51.100.77]
+    By:   edge-gw.sutech-mock.example (ESMTP id e08Hop1)
+    Time: Thu, 10 Dec 2026 08:15:41 +0200
+    Type: External
+
+Hop 2:
+    From: edge-gw.sutech-mock.example [10.10.5.10]
+    By:   mailbox01.sutech-mock.example (ESMTPS id e08Hop2)
+    Time: Thu, 10 Dec 2026 08:15:44 +0200
+    Delay: +3 seconds
+    Type: Internal

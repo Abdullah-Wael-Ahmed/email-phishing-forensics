@@ -1,0 +1,5 @@
+Email_ID: E09
+    Source: Email body (text/plain)
+    Defanged_URL: hxxps[://]click[.]bulk-mailer[.]test/r?dest=aHR0cHM6Ly9ldmVudHMtcG9ydGFsLnRlc3Qvc2lnbnVw
+    CyberChef_Decoded: Redirect = hxxps[://]events-portal[.]test/signup
+    Finding: Bulk-mailer redirect tracker with Base64-obfuscated destination (hxxps[://]events-portal[.]test/signup) (T1566.002); defanged offline, never clicked.

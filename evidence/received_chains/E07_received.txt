@@ -1,0 +1,12 @@
+Hop 1:
+    From: gw99.pay-notify.invalid [203.0.113.99]
+    By:   edge-gw.sutech-mock.example (ESMTP id e07Hop1)
+    Time: Wed, 09 Dec 2026 14:22:19 +0200
+    Type: External
+
+Hop 2:
+    From: edge-gw.sutech-mock.example [10.10.5.10]
+    By:   mailbox01.sutech-mock.example (ESMTPS id e07Hop2)
+    Time: Wed, 09 Dec 2026 14:22:22 +0200
+    Delay: +3 seconds
+    Type: Internal

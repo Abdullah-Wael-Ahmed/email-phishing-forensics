@@ -1,0 +1,5 @@
+Hops: None (0 Received headers present)
+    Missing Mandatory Headers: From, Received, Authentication-Results
+    Date Header: NOT-A-VALID-RFC5322-DATE (malformed)
+    MIME Boundary: ====TRUNCATED_BOUNDARY_E04==== (truncated)
+    TC-02 Status: Inconclusive (delivery path cannot be reconstructed; do not guess)

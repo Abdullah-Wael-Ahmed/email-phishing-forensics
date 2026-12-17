@@ -1,0 +1,20 @@
+Return-Path: <daemon@parcel-dispatch.invalid>
+Delivered-To: logistics@sutech-mock.example
+Received: from edge-gw.sutech-mock.example (edge-gw.sutech-mock.example [10.10.5.10])
+	by mailbox01.sutech-mock.example with ESMTPS id e08Hop2
+	for <logistics@sutech-mock.example>; Thu, 10 Dec 2026 08:15:44 +0200
+Received: from node77.parcel-dispatch.invalid (node77.parcel-dispatch.invalid [198.51.100.77])
+	by edge-gw.sutech-mock.example with ESMTP id e08Hop1
+	for <logistics@sutech-mock.example>; Thu, 10 Dec 2026 08:15:41 +0200
+Authentication-Results: edge-gw.sutech-mock.example;
+	spf=fail (sender IP 198.51.100.77 not authorized) smtp.mailfrom=parcel-dispatch.invalid;
+	dkim=none;
+	dmarc=fail (p=QUARANTINE) header.from=courier-mock.example
+From: "Express Courier Desk" <dispatch@courier-mock.example>
+To: <logistics@sutech-mock.example>
+Subject: Delivery Failed - Open Attached Shipping Label Immediately
+Date: Thu, 10 Dec 2026 08:15:40 +0200
+Message-ID: <20261210081540.3091@parcel-dispatch.invalid>
+X-Originating-IP: [198.51.100.77]
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="====C3T02_BOUNDARY_E08===="

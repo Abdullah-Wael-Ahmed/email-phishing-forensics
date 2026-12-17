@@ -1,0 +1,8 @@
+Email_ID: E07
+Attachment: Payment_Receipt.pdf.html
+SHA256: 6D8A2BF8A9D4AB7F8321A61FEE54E5F9327BA09112CAD109E848042538A8A6CD
+Declared_MIME: application/pdf
+Magic_Bytes: 3C 21 44 4F 43 54 59 50 45 20 68 74 6D 6C 3E (<!DOCTYPE html> - HTML document, ASCII text)
+MIME_Magic_Mismatch: Yes (declared application/pdf vs actual HTML document; double extension .pdf.html)
+Static_Indicators: POST credential-harvesting form action=hxxps[://]pay-verify[.]invalid/harvest/session; email and password input fields
+Safe_TC03_Note: Inspected statically in offline Kali VM (network disconnected) and offline CyberChef; never rendered or executed; VirusTotal hash-only check (0 matches - synthetic).

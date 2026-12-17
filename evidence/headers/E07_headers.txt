@@ -1,0 +1,21 @@
+Return-Path: <bounce@pay-notify.invalid>
+Delivered-To: staff.user07@sutech-mock.example
+Received: from edge-gw.sutech-mock.example (edge-gw.sutech-mock.example [10.10.5.10])
+	by mailbox01.sutech-mock.example with ESMTPS id e07Hop2
+	for <staff.user07@sutech-mock.example>; Wed, 09 Dec 2026 14:22:22 +0200
+Received: from gw99.pay-notify.invalid (gw99.pay-notify.invalid [203.0.113.99])
+	by edge-gw.sutech-mock.example with ESMTP id e07Hop1
+	for <staff.user07@sutech-mock.example>; Wed, 09 Dec 2026 14:22:19 +0200
+Authentication-Results: edge-gw.sutech-mock.example;
+	spf=softfail (203.0.113.99 is soft-failed) smtp.mailfrom=pay-notify.invalid;
+	dkim=fail reason="body hash did not verify" header.d=sutech-mock.example;
+	dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=sutech-mock.example
+From: "Treasury Payment Gateway" <receipts@sutech-mock.example>
+Reply-To: <support@pay-verify.invalid>
+To: <staff.user07@sutech-mock.example>
+Subject: Immediate Confirmation Required: Payment Receipt Attached
+Date: Wed, 09 Dec 2026 14:22:18 +0200
+Message-ID: <20261209142218.6102@pay-notify.invalid>
+X-Originating-IP: [203.0.113.99]
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="====C3T02_BOUNDARY_E07===="

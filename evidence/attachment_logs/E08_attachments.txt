@@ -1,0 +1,8 @@
+Email_ID: E08
+Attachment: Shipping_Label.zip
+SHA256: 56A5286DC760BF7847B11D1CFB18A2F189A5666DD54575793F06AE43E6849388
+Declared_MIME: application/zip
+Magic_Bytes: 50 4B 03 04 (Zip archive data)
+Inner_Files: Shipping_Label.pdf.js (double extension; SHA256: 1A4ECF064C74236D7CD2D5A055EC9FB476A6888AAF49AC33284987C16E3F7786)
+Static_Indicators: Mock stage-2 dropper URL hxxps[://]cdn-stage[.]invalid/drop/payload.bin; WScript.Shell reference
+Safe_TC03_Note: Inspected statically via unzip -l / unzip -p in offline Kali VM (network disconnected) and offline CyberChef; never executed; VirusTotal hash-only check (0 matches - synthetic).

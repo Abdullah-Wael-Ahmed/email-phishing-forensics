@@ -1,0 +1,28 @@
+IOC_ID,Email_ID,IOC_Type,Defanged_Value,Source_Artifact,MITRE_ATTACK,Confidence,Recommended_Action,Notes
+IOC-01,E01,IPv4,203[.]0[.]113[.]45,E01_received.txt; Header_Auth_Workbook.csv,T1566.002,High,Block IP at Edge Gateway,External spoofed relay sending credential phish (SPF=Fail DMARC=Fail)
+IOC-02,E02,IPv4,198[.]51[.]100[.]22,E02_received.txt; Header_Auth_Workbook.csv,T1656,High,Block IP at Edge Gateway,External relay spoofing CFO wire-change request
+IOC-03,E05,IPv4,192[.]0[.]2[.]88,E05_received.txt; Header_Auth_Workbook.csv,T1566.002,Medium,Monitor and Tag External Sender IP,Originating IP for lookalike billing domain (SPF/DKIM pass; DMARC=None)
+IOC-04,E06,IPv4,198[.]51[.]100[.]51,E06_received.txt; Header_Auth_Workbook.csv,T1566.001,High,Block IP at Edge Gateway,External relay delivering fake macro .docm invoice
+IOC-05,E07,IPv4,203[.]0[.]113[.]99,E07_received.txt; Header_Auth_Workbook.csv,T1566.001,High,Block IP at Edge Gateway,External relay delivering MIME-spoofed .pdf.html credential harvester
+IOC-06,E08,IPv4,198[.]51[.]100[.]77,E08_received.txt; Header_Auth_Workbook.csv,T1566.001,High,Block IP at Edge Gateway,External relay delivering .zip/.pdf.js dropper
+IOC-07,E09,IPv4,192[.]0[.]2[.]140,E09_received.txt; Header_Auth_Workbook.csv,T1566.002,Medium,Monitor and Rate-Limit Bulk Relay,Bulk marketing relay using Base64 redirect tracker
+IOC-08,E01,Domain,sutech-m0ck[.]invalid,E01_headers.txt; E01_urls.txt,T1566.002,High,Block Domain (DNS/Proxy/Gateway),Typosquat domain (zero '0' in m0ck) used in Reply-To and SSO phish link
+IOC-09,E01,Domain,mailer-relay[.]invalid,E01_headers.txt,T1566.002,High,Block Sender Domain,Unaligned Return-Path and Message-ID relay spoofing IT Helpdesk
+IOC-10,E02,Domain,mail-drop[.]invalid,E02_headers.txt,T1656,High,Block Reply-To Domain,BEC Reply-To dropbox (cfo.finance.office@mail-drop[.]invalid)
+IOC-11,E02,Domain,smtp-drop[.]invalid,E02_headers.txt,T1656,High,Block Sender Domain,Spoofed CFO Return-Path and Message-ID domain
+IOC-12,E05,Domain,sutech-billing-portal[.]test,E05_headers.txt; E05_urls.txt,T1566.002,Medium,Quarantine + Lookalike Brand Alert,Lookalike partner domain passing own SPF/DKIM with DMARC=None
+IOC-13,E05,Domain,external-finance[.]invalid,E05_headers.txt,T1656,Medium,Quarantine + External Reply-To Banner,Mismatched Reply-To remittance domain
+IOC-14,E06,Domain,inv-sender[.]invalid,E06_headers.txt,T1566.001,High,Block Sender Domain,Unaligned Return-Path sending fake macro .docm attachment
+IOC-15,E07,Domain,pay-verify[.]invalid,E07_headers.txt; E07_urls.txt,T1566.001,High,Block Domain (DNS/Proxy/Gateway),Reply-To and embedded HTML credential harvester POST domain
+IOC-16,E08,Domain,cdn-stage[.]invalid,E08_urls.txt; E08_attachments.txt,T1566.001,High,Block Domain (DNS/Proxy/Firewall),Stage-2 payload download host referenced in Shipping_Label.pdf.js
+IOC-17,E09,Domain,click[.]bulk-mailer[.]test,E09_urls.txt,T1566.002,Medium,Inspect Redirects / Rewrite URL,Unauthenticated bulk redirect tracker wrapping Base64 destination
+IOC-18,E01,URL,hxxps[://]sutech-m0ck[.]invalid/sso/verify?u=c3RhZmYudXNlcjAxQHN1dGVjaC1tb2NrLmV4YW1wbGU=&next=login,E01_urls.txt; URL_Analysis_Matrix.csv,T1566.002,High,Block URL,Typosquat SSO credential lure with Base64 victim email parameter
+IOC-19,E05,URL,hxxps[://]sutech-billing-portal[.]test/remit/update-bank,E05_urls.txt; URL_Analysis_Matrix.csv,T1566.002,Medium,Flag / Rewrite URL for SOC Review,Lookalike vendor billing bank-update page
+IOC-20,E07,URL,hxxps[://]pay-verify[.]invalid/harvest/session,E07_urls.txt; E07_harvest_form.png,T1566.001,High,Block URL,Embedded HTML form POST credential harvester inside Payment_Receipt.pdf.html
+IOC-21,E08,URL,hxxps[://]cdn-stage[.]invalid/drop/payload.bin,E08_urls.txt; E08_js_script.png,T1566.001,High,Block URL,Stage-2 dropper payload URL inside Shipping_Label.pdf.js
+IOC-22,E09,URL,hxxps[://]click[.]bulk-mailer[.]test/r?dest=aHR0cHM6Ly9ldmVudHMtcG9ydGFsLnRlc3Qvc2lnbnVw,E09_urls.txt; URL_Analysis_Matrix.csv,T1566.002,Medium,Inspect Redirect / Warn User,Base64-obfuscated redirect tracker URL
+IOC-23,E09,URL,hxxps[://]events-portal[.]test/signup,E09_urls.txt; E09_cyberchef_b64_defang.png,T1566.002,Medium,Monitor Destination,CyberChef Base64-decoded redirect destination from E09
+IOC-24,E06,SHA256,D866CC9F606454163CF29AED30A1A2AF694F9F5D534A4FD033AFFD4EC5D25B4C,sha256_ledger.csv; E06_attachments.txt,T1566.001,High,Block Attachment Hash + Block .docm,Invoice_2026_Q4.docm containing mock AutoOpen/WScript.Shell macro strings
+IOC-25,E07,SHA256,6D8A2BF8A9D4AB7F8321A61FEE54E5F9327BA09112CAD109E848042538A8A6CD,sha256_ledger.csv; E07_attachments.txt,T1566.001,High,Block Attachment Hash + Block MIME Mismatch,Payment_Receipt.pdf.html declared application/pdf with HTML magic bytes
+IOC-26,E08,SHA256,56A5286DC760BF7847B11D1CFB18A2F189A5666DD54575793F06AE43E6849388,sha256_ledger.csv; E08_attachments.txt,T1566.001,High,Block Attachment Hash + Inspect ZIPs,Shipping_Label.zip archive wrapping double-extension .pdf.js stub
+IOC-27,E08,SHA256,1A4ECF064C74236D7CD2D5A055EC9FB476A6888AAF49AC33284987C16E3F7786,sha256_ledger.csv; E08_attachments.txt,T1566.001,High,Block Inner Script Hash + Block .js in ZIP,Shipping_Label.pdf.js inner mock dropper script

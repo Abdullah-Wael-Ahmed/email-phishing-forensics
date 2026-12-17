@@ -1,0 +1,10 @@
+# Office / Excel temporary lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+*.tmp
+
+# Windows / macOS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

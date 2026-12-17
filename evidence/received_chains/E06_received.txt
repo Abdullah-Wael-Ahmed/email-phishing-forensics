@@ -1,0 +1,12 @@
+Hop 1:
+    From: srv51.inv-sender.invalid [198.51.100.51]
+    By:   edge-gw.sutech-mock.example (ESMTP id e06Hop1)
+    Time: Wed, 09 Dec 2026 09:30:13 +0200
+    Type: External
+
+Hop 2:
+    From: edge-gw.sutech-mock.example [10.10.5.10]
+    By:   mailbox01.sutech-mock.example (ESMTPS id e06Hop2)
+    Time: Wed, 09 Dec 2026 09:30:16 +0200
+    Delay: +3 seconds
+    Type: Internal

@@ -1,0 +1,51 @@
+Return-Path: <comms@sutech-mock.example>
+Delivered-To: all-staff@sutech-mock.example
+Received: from edge-gw.sutech-mock.example (edge-gw.sutech-mock.example [10.10.5.10])
+	by mailbox01.sutech-mock.example with ESMTPS id e10Hop2
+	for <all-staff@sutech-mock.example>; Thu, 10 Dec 2026 15:00:15 +0200
+Received: from comms.sutech-mock.example (comms.sutech-mock.example [10.10.5.15])
+	by edge-gw.sutech-mock.example with ESMTPS id e10Hop1
+	for <all-staff@sutech-mock.example>; Thu, 10 Dec 2026 15:00:13 +0200
+Authentication-Results: edge-gw.sutech-mock.example;
+	spf=pass (10.10.5.15 is authorized for sutech-mock.example) smtp.mailfrom=sutech-mock.example;
+	dkim=pass header.d=sutech-mock.example header.s=s1;
+	dmarc=pass (p=REJECT sp=REJECT) header.from=sutech-mock.example
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sutech-mock.example; s=s1;
+	h=from:to:subject:date:message-id; bh=SYNTHETIC_DEMO_BH_E10=;
+	b=SYNTHETIC_DEMO_SIGNATURE_E10==
+From: "Internal Communications" <comms@sutech-mock.example>
+To: <all-staff@sutech-mock.example>
+Subject: Q4 2026 Campus Sustainability Bulletin
+Date: Thu, 10 Dec 2026 15:00:12 +0200
+Message-ID: <20261210150012.2044@comms.sutech-mock.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="====C3T02_BOUNDARY_E10===="
+
+--====C3T02_BOUNDARY_E10====
+Content-Type: text/plain; charset="utf-8"
+
+Dear Colleagues,
+
+Attached is the Q4 2026 Campus Sustainability Bulletin summarizing this quarter's
+recycling milestones and energy savings across laboratories.
+
+Best regards,
+Internal Communications (Synthetic Benign PDF Sample - CET231 P07)
+--====C3T02_BOUNDARY_E10====
+Content-Type: application/pdf; name="Q4_2026_Sustainability_Bulletin.pdf"
+Content-Disposition: attachment; filename="Q4_2026_Sustainability_Bulletin.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCA3NCA+PgpzdHJlYW0KQlQgL0YxIDEyIFRm
+IDcyIDcyMCBUZCAoU1UgVEVDSCBNb2NrIFE0IDIwMjYgU3VzdGFpbmFiaWxpdHkgQnVsbGV0aW4g
+LSBJbmVydCBEZW1vIFBERikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8IC9UeXBl
+IC9Gb250IC9TdWJ0eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGljYSA+PgplbmRvYmoKeHJl
+ZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTgg
+MDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMjQxIDAwMDAwIG4gCjAwMDAwMDAz
+NjUgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBSID4+CnN0YXJ0eHJlZgo0
+MzUKJSVFT0YK
+--====C3T02_BOUNDARY_E10====--

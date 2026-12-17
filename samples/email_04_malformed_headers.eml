@@ -1,0 +1,12 @@
+To: <staff.user04@sutech-mock.example>
+Subject: [Corrupted Transfer] Unverified Delivery Notice
+Date: NOT-A-VALID-RFC5322-DATE
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="====TRUNCATED_BOUNDARY_E04===="
+
+--====TRUNCATED_BOUNDARY_E04====
+Content-Type: text/plain; charset="utf-8"
+
+Notice: Transfer interrupted during SMTP relay ingestion.
+Mandatory From, Received, and Authentication-Results headers are missing.
+[EOF_TRUNCATED_NO_CLOSING_BOUNDARY]

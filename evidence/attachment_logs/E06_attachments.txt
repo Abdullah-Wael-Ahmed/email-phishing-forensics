@@ -1,0 +1,8 @@
+Email_ID: E06
+Attachment: Invoice_2026_Q4.docm
+SHA256: D866CC9F606454163CF29AED30A1A2AF694F9F5D534A4FD033AFFD4EC5D25B4C
+Declared_MIME: application/vnd.ms-word.document.macroEnabled.12
+Magic_Bytes: 50 4B 03 04 (ZIP/OOXML - Microsoft Word 2007+)
+Inner_Files: [Content_Types].xml; word/document.xml; word/vbaProject_INERT_MOCK.txt
+Static_Indicators: Sub AutoOpen(), CreateObject("WScript.Shell"), powershell -NoP -W Hidden -Enc [REDACTED_SYNTHETIC]
+Safe_TC03_Note: Inspected statically in offline Kali VM (network disconnected) and offline CyberChef; never executed; VirusTotal hash-only check (0 matches - synthetic).

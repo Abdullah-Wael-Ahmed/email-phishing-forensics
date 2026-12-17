@@ -1,0 +1,21 @@
+Return-Path: <bounce@smtp-drop.invalid>
+Delivered-To: accounts.payable@sutech-mock.example
+Received: from edge-gw.sutech-mock.example (edge-gw.sutech-mock.example [10.10.5.10])
+	by mailbox01.sutech-mock.example with ESMTPS id e02Hop2
+	for <accounts.payable@sutech-mock.example>; Mon, 07 Dec 2026 13:05:15 +0200
+Received: from host22.smtp-drop.invalid (host22.smtp-drop.invalid [198.51.100.22])
+	by edge-gw.sutech-mock.example with ESMTP id e02Hop1
+	for <accounts.payable@sutech-mock.example>; Mon, 07 Dec 2026 13:05:12 +0200
+Authentication-Results: edge-gw.sutech-mock.example;
+	spf=fail (sender IP 198.51.100.22 is not authorized) smtp.mailfrom=smtp-drop.invalid;
+	dkim=fail reason="signature verification failed" header.d=sutech-mock.example;
+	dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=sutech-mock.example
+From: "Dr. Karim Mansour (CFO)" <cfo@sutech-mock.example>
+Reply-To: <cfo.finance.office@mail-drop.invalid>
+To: <accounts.payable@sutech-mock.example>
+Subject: Confidential: Urgent Supplier IBAN Update Before 16:00
+Date: Mon, 07 Dec 2026 13:05:11 +0200
+Message-ID: <20261207130511.5512@smtp-drop.invalid>
+X-Originating-IP: [198.51.100.22]
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"

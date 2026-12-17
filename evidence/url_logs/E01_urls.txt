@@ -1,0 +1,5 @@
+Email_ID: E01
+    Source: Email body (text/plain & text/html)
+    Defanged_URL: hxxps[://]sutech-m0ck[.]invalid/sso/verify?u=c3RhZmYudXNlcjAxQHN1dGVjaC1tb2NrLmV4YW1wbGU=&next=login
+    CyberChef_Decoded: u = staff.user01@sutech-mock.example (Base64 victim email)
+    Finding: Typosquatted domain (zero '0' in m0ck) + credential-harvesting lure (T1566.002); defanged offline, never clicked.
