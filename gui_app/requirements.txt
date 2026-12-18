@@ -1,0 +1,4 @@
+# CET231 P07: Phishing Email Forensics — Offline Static GUI (Team C3-T02)
+# Runtime GUI & CLI use 100% Python Standard Library (zero third-party runtime dependencies).
+# pytest is used exclusively for running automated validation tests:
+pytest>=8.0.0

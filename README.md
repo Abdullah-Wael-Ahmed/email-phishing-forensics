@@ -37,6 +37,7 @@ P07_C3-T02_Manual/
 |-- controls/
 |   |-- staff_phishing_triage_checklist.pdf   # Standalone 1-page non-technical staff handout
 |   `-- 5_gateway_filter_recommendations.pdf  # 5 prioritized SEG rules + Before/After impact matrix
+|-- gui_app/                                  # Self-contained offline Tkinter static triage GUI & pytest suite
 `-- report/                                   # Phase 2 IEEE report PDF & 10-minute demo slide deck
 ```
 
@@ -110,3 +111,20 @@ Expected output: **0 matches**.
 - **100% Synthetic Inert Data:** All 10 `.eml` samples use exclusively RFC 2606 reserved domains (`.example`, `.test`, `.invalid`), RFC 5737 documentation IPs (`192.0.2.x`, `198.51.100.x`, `203.0.113.x`), RFC 1918 internal relay IPs (`10.10.5.x`), and inert mock attachments with zero executable malware.
 - **Handling Policy:** Never open `.eml` files in a mail client, never click links, never execute attachments, and never upload files to public sandboxes.
 - **Legal Compliance:** No real mailboxes or personal data were collected or processed, complying with Egyptian Anti-Cybercrime Law No. 175 of 2018 and Personal Data Protection Law No. 151 of 2020.
+
+---
+
+## 7. Interactive Offline Static Triage GUI (`gui_app/`)
+
+A self-contained Python `tkinter`/`ttk` desktop workbench is included in `gui_app/` (zero external runtime dependencies; 100% read-only and offline per `TC-03`). It reads `samples/` (`E01`-`E10`) and verifies hashes against `evidence/sha256_ledger.csv` without modifying any repository files, while also supporting live triage of unseen `.eml` test samples during the demo and viva:
+
+```powershell
+# Launch the desktop forensic GUI (auto-loads samples/ E01-E10 read-only)
+python .\gui_app\main.py
+
+# Optional headless CLI verification summary across E01-E10
+python .\gui_app\main.py --cli
+
+# Run the automated pytest validation suite (TC-01..TC-05 & workbook parity)
+pytest .\gui_app\tests -v
+```
