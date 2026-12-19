@@ -1,0 +1,32 @@
+title: Suspicious Email Attachment MIME Mismatch, Macro Stub, or Nested Script
+id: 6d4e2a10-7b1f-4c9e-9a02-c3t02p070002
+status: experimental
+description: Detects disguised email attachments exhibiting MIME-to-magic-byte mismatch, double extensions, macro-enabled Office stubs, or script payloads packed inside ZIP archives.
+references:
+    - https://csrc.nist.gov/publications/detail/sp/800-86/final
+    - https://attack.mitre.org/techniques/T1566/001/
+author: Mohanad Ahmed Abdellatif (CET231 Team C3-T02)
+date: 2026-12-19
+tags:
+    - attack.initial_access
+    - attack.t1566.001
+logsource:
+    category: email_gateway
+    product: mail_security
+detection:
+    selection_mime_mismatch:
+        attachments.has_mime_mismatch: true
+    selection_double_ext:
+        attachments.has_double_extension: true
+    selection_macro_lure:
+        attachments.has_macro_or_script_indicators: true
+    selection_nested_script:
+        attachments.inner_extensions|contains:
+            - .js
+            - .vbs
+            - .hta
+            - .ps1
+    condition: selection_mime_mismatch or selection_double_ext or selection_macro_lure or selection_nested_script
+falsepositives:
+    - Legitimate automated report exports wrapped in passwordless ZIPs containing benign HTML documentation (rare; verify magic bytes)
+level: critical

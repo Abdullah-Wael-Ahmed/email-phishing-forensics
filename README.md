@@ -24,21 +24,25 @@ P07_C3-T02_Manual/
 |   |-- attachment_logs/                      # Static attachment triage logs (E06, E07, E08, E10)
 |   `-- screenshots/                          # 25 cropped-only PNG screenshots (PowerShell, VS Code, CyberChef, Kali, VT)
 |-- workbooks/
-|   |-- P07_Master_Analysis_Workbook.xlsx     # Combined 7-tab formatted Excel workbook
+|   |-- P07_Master_Analysis_Workbook.xlsx     # Combined 9-tab formatted Excel workbook
 |   |-- P07_Master_Analysis_Workbook.csv      # 10-email master scores, verdicts, citations, SHA-256 hashes
 |   |-- Header_Auth_Workbook.csv              # SPF/DKIM/DMARC, header alignment, Received hops, scores
 |   |-- URL_Analysis_Matrix.csv               # Defanged URLs, typosquatting, Base64 decodes, URL scores
 |   |-- Attachment_Triage_Workbook.csv        # Magic bytes, MIME-vs-magic mismatches, ZIP entries, VT hash checks
-|   |-- TC05_Repeatability_Audit.csv          # Repeatability audit sheet (Pass 1 recorded; Pass 2 N/A Solo)
+|   |-- TC05_Repeatability_Audit.csv          # Repeatability audit sheet (Pass 1 Abdallah + Pass 2 Malak)
 |   |-- Validation_Cases_TC01_TC05.csv        # Master Book p. 54 validation case verification matrix
 |   `-- Contribution_Ledger.csv               # Deliverable ownership and verification ledger
 |-- iocs/
 |   `-- consolidated_iocs.csv                 # 27 defanged IOCs (7 IPs, 10 domains, 6 URLs, 4 SHA-256 hashes)
 |-- controls/
 |   |-- staff_phishing_triage_checklist.pdf   # Standalone 1-page non-technical staff handout
-|   `-- 5_gateway_filter_recommendations.pdf  # 5 prioritized SEG rules + Before/After impact matrix
+|   |-- 5_gateway_filter_recommendations.pdf  # 5 prioritized SEG rules + Before/After impact matrix
+|   `-- phishing_triage_decision_tree.png     # Stretch: 4-gate SOC static triage decision tree
+|-- sigma_rules/                              # Stretch: 5 Sigma email-gateway detection rules (.yml)
+|-- scripts/                                  # Offline CLI triage wrapper & Sigma validation script
 |-- gui_app/                                  # Self-contained offline Tkinter static triage GUI & pytest suite
-`-- report/                                   # Phase 2 IEEE report PDF & 10-minute demo slide deck
+|-- AI_DISCLOSURE_LOG.md                      # Master Book s.11 AI code/tooling disclosure log
+`-- report/                                   # Phase 2 official-template report PDF & 10-minute demo slide deck
 ```
 
 ---
@@ -102,7 +106,8 @@ Expected output: **0 matches**.
 - **Consolidated IOCs (`iocs/consolidated_iocs.csv`):** 27 defanged indicators (7 external IPs, 10 domains, 6 URLs, 4 attachment SHA-256 hashes) mapped to MITRE ATT&CK (`T1566.001`, `T1566.002`, `T1656`).
 - **Gateway Controls (`controls/5_gateway_filter_recommendations.pdf`):** Five prioritized SEG rules (DMARC `p=reject`, deep attachment/magic-byte inspection, lookalike/Reply-To detection, click-time URL rewriting, RFC 5322 header gate) achieving **5/5 Phishing blocked (100%)**, **2/2 Suspicious flagged**, **1/1 Malformed quarantined**, and **0/2 Benign false positives**.
 - **Staff Handout (`controls/staff_phishing_triage_checklist.pdf`):** Standalone 1-page, plain-English checklist with zero technical jargon for non-technical employees.
-- **Validation Cases (`workbooks/Validation_Cases_TC01_TC05.csv`):** `TC-01`, `TC-02`, `TC-03`, and `TC-04` passed; `TC-05` is transparently documented as `N/A (Solo)` under single-analyst execution.
+- **Validation Cases (`workbooks/Validation_Cases_TC01_TC05.csv`):** All five checks (`TC-01` through `TC-05`) passed (`3/3` exact agreement between Pass 1 and Pass 2 in `workbooks/TC05_Repeatability_Audit.csv`).
+- **Stretch Bonus (`sigma_rules/`, `scripts/validate_sigma_rules.py`):** 5 Sigma email-gateway rules validated (`5/5 PASS`, `0` benign false positives across `E03` and `E10`) plus `controls/phishing_triage_decision_tree.png`.
 
 ---
 

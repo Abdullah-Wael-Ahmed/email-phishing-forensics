@@ -1,0 +1,27 @@
+title: Obfuscated Redirect, Base64 Victim Parameter, or Embedded Harvester URL
+id: 6d4e2a10-7b1f-4c9e-9a04-c3t02p070004
+status: experimental
+description: Detects URLs containing Base64-encoded redirect/recipient parameters, typosquatting domains, HTML form harvest actions, or stage-2 script drop URLs on non-official hosts.
+references:
+    - https://www.cisa.gov/resources-tools/resources/phishing-guidance-stopping-attack-cycle-phase-one
+    - https://attack.mitre.org/techniques/T1566/002/
+author: Mohanad Ahmed Abdellatif (CET231 Team C3-T02)
+date: 2026-12-19
+tags:
+    - attack.initial_access
+    - attack.t1566.002
+    - attack.t1566.001
+logsource:
+    category: email_gateway
+    product: mail_security
+detection:
+    selection_encoded_param:
+        urls.has_encoded_param_or_redirect: true
+    selection_embedded_harvest:
+        urls.has_embedded_attachment_url: true
+    filter_official_only:
+        urls.all_official_domain: true
+    condition: (selection_encoded_param or selection_embedded_harvest) and not filter_official_only
+falsepositives:
+    - Legitimate email service providers (ESPs) using click-tracking wrappers with Base64 dest= parameters (apply F4 time-of-click inspection)
+level: medium

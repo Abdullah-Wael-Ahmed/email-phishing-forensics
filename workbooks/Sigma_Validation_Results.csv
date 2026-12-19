@@ -1,0 +1,6 @@
+Rule_File,Rule_ID,Title,Level,Matched_Emails,Hit_Count,Benign_False_Positives,Status
+rule_01_dmarc_spf_spoofing.yml,6d4e2a10-7b1f-4c9e-9a01-c3t02p070001,Email Gateway DMARC and SPF Alignment Failure (Brand Spoofing),high,E01; E02; E06; E07; E08,5,0,PASS
+rule_02_attachment_mime_mismatch_double_ext.yml,6d4e2a10-7b1f-4c9e-9a02-c3t02p070002,"Suspicious Email Attachment MIME Mismatch, Macro Stub, or Nested Script",critical,E06; E07; E08,3,0,PASS
+rule_03_lookalike_domain_reply_to_bec.yml,6d4e2a10-7b1f-4c9e-9a03-c3t02p070003,Lookalike Sender Domain or External Reply-To Hijack (BEC / Impersonation),high,E01; E02; E05; E07,4,0,PASS
+rule_04_encoded_redirect_and_typosquat_url.yml,6d4e2a10-7b1f-4c9e-9a04-c3t02p070004,"Obfuscated Redirect, Base64 Victim Parameter, or Embedded Harvester URL",medium,E01; E07; E08; E09,4,0,PASS
+rule_05_rfc5322_malformed_headers_gate.yml,6d4e2a10-7b1f-4c9e-9a05-c3t02p070005,RFC 5322 Mandatory Header Missing or Malformed Email Quarantine Gate,medium,E04,1,0,PASS

@@ -1,0 +1,32 @@
+title: Email Gateway DMARC and SPF Alignment Failure (Brand Spoofing)
+id: 6d4e2a10-7b1f-4c9e-9a01-c3t02p070001
+status: experimental
+description: Detects inbound email failing DMARC policy alongside SPF fail or softfail, indicative of spoofed organizational or partner sender domains.
+references:
+    - https://datatracker.ietf.org/doc/html/rfc7208
+    - https://datatracker.ietf.org/doc/html/rfc7489
+    - https://attack.mitre.org/techniques/T1566/
+author: Mohanad Ahmed Abdellatif (CET231 Team C3-T02)
+date: 2026-12-19
+tags:
+    - attack.initial_access
+    - attack.t1566.001
+    - attack.t1566.002
+    - attack.t1656
+logsource:
+    category: email_gateway
+    product: mail_security
+detection:
+    selection_dmarc_fail:
+        auth.dmarc: fail
+    selection_spf_bad:
+        auth.spf:
+            - fail
+            - softfail
+    filter_internal_relay:
+        headers.hop1_is_internal: true
+        auth.dmarc: pass
+    condition: selection_dmarc_fail and selection_spf_bad and not filter_internal_relay
+falsepositives:
+    - Misconfigured third-party marketing relays forwarding mail without SRS or DKIM re-signing during p=none monitoring
+level: high

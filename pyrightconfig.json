@@ -1,0 +1,7 @@
+{
+  "extraPaths": [
+    "gui_app",
+    "scripts"
+  ],
+  "pythonVersion": "3.11"
+}

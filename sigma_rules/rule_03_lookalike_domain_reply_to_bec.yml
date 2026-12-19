@@ -1,0 +1,34 @@
+title: Lookalike Sender Domain or External Reply-To Hijack (BEC / Impersonation)
+id: 6d4e2a10-7b1f-4c9e-9a03-c3t02p070003
+status: experimental
+description: Detects business email compromise and impersonation attempts combining external Reply-To divergence or lookalike domains with weak DMARC or urgent financial/account pretexts.
+references:
+    - https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-177r1.pdf
+    - https://attack.mitre.org/techniques/T1656/
+author: Mohanad Ahmed Abdellatif (CET231 Team C3-T02)
+date: 2026-12-19
+tags:
+    - attack.initial_access
+    - attack.t1656
+    - attack.t1566.002
+logsource:
+    category: email_gateway
+    product: mail_security
+detection:
+    selection_reply_mismatch:
+        headers.reply_to_mismatch: true
+    selection_lookalike:
+        urls.has_lookalike_or_typosquat: true
+    selection_weak_dmarc:
+        auth.dmarc:
+            - fail
+            - none
+    filter_official_aligned:
+        auth.spf: pass
+        auth.dkim: pass
+        auth.dmarc: pass
+        headers.reply_to_mismatch: false
+    condition: (selection_reply_mismatch or selection_lookalike) and selection_weak_dmarc and not filter_official_aligned
+falsepositives:
+    - External ticketing or vendor SaaS platforms using a separate support Reply-To without DMARC enforcement (mitigate via vendor allow-list)
+level: high

@@ -8,3 +8,12 @@
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Python caches & environment
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Generated submission archives
+*.zip

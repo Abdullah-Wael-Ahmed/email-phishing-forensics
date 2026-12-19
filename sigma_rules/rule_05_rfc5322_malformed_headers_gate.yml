@@ -1,0 +1,20 @@
+title: RFC 5322 Mandatory Header Missing or Malformed Email Quarantine Gate
+id: 6d4e2a10-7b1f-4c9e-9a05-c3t02p070005
+status: experimental
+description: Detects truncated or malformed messages lacking mandatory RFC 5322 / forensic headers (From, Received chain, valid Date, or Authentication-Results) so analysts classify Inconclusive rather than guessing.
+references:
+    - https://datatracker.ietf.org/doc/html/rfc5322
+author: Mohanad Ahmed Abdellatif (CET231 Team C3-T02)
+date: 2026-12-19
+tags:
+    - attack.defense_evasion
+logsource:
+    category: email_gateway
+    product: mail_security
+detection:
+    selection_invalid_headers:
+        headers.mandatory_valid: false
+    condition: selection_invalid_headers
+falsepositives:
+    - Corrupted MTA queue transfers or truncated diagnostic bounce messages requiring SOC quarantine and re-collection
+level: medium
